@@ -1,0 +1,45 @@
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Security.frmLogin.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Security.frmSplash.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.csproj.GenerateResource.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.AssemblyInfoInputs.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.AssemblyInfo.cs
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.csproj.CoreCompileInputs.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Properties.Resources.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Shared.frmMain.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.exe
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.deps.json
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.runtimeconfig.json
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.pdb
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\refint\MCERP.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.pdb
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.genruntimeconfig.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\ref\MCERP.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Personnel.frmPersonnelDashboard.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Personnel.frmSoldiers.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.exe
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.deps.json
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.runtimeconfig.json
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\MCERP.pdb
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\bin\Debug\net10.0-windows\NuGet.Frameworks.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.csproj.AssemblyReference.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Personnel.frmPersonnelDashboard.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Personnel.frmSoldiers.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Security.frmLogin.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Security.frmSplash.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Forms.Shared.frmMain.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.Properties.Resources.resources
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.csproj.GenerateResource.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.AssemblyInfoInputs.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.AssemblyInfo.cs
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.csproj.CoreCompileInputs.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.csproj.Up2Date
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\refint\MCERP.dll
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.pdb
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\MCERP.genruntimeconfig.cache
+C:\Users\ابو اسد.DESKTOP-4M6OORR\Desktop\مجلد جديد (2)\Projects\MCERP Enterprise\MCERP\obj\Debug\net10.0-windows\ref\MCERP.dll
