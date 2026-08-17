@@ -1,0 +1,62 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Pp]ublish/
+TestResults/
+artifacts/
+
+# Visual Studio / IDE
+.vs/
+.vscode/
+.idea/
+_ReSharper*/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.VC.db
+*.VC.opendb
+*.cache
+*.pidb
+*.svclog
+*.vsp
+*.vspx
+*.ncb
+*.aps
+*.ilk
+*.pch
+*.DotSettings.user
+
+# NuGet / package caches
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+
+# SQL Server / local database artifacts
+*.mdf
+*.ldf
+*.ndf
+*.bak
+*.trn
+*.dacpac
+*.bacpac
+*.dbmdl
+*.sqlplan
+
+# Local secrets / machine-specific settings
+secrets.json
+*.secrets.json
+*.secret.json
+*.local.json
+*.private.json
+local.settings.json
+appsettings.*.local.json
+*.dbconfig
+
+# Keep SQL scripts and source files tracked.
+# Do not ignore *.sql.
